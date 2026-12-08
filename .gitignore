@@ -6,3 +6,4 @@ website/
 docs-minimind/
 *.jsonl
 log
+*.log
